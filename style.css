@@ -1,0 +1,165 @@
+:root {
+  --bg: #101827;
+  --card: #1e293b;
+  --accent: #7c3aed;
+  --success: #10b981;
+  --danger: #ef4444;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.app {
+  width: 100%;
+  max-width: 700px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.3);
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+input, select, button {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+}
+
+input, select {
+  flex: 1;
+  background: #334155;
+  color: white;
+}
+
+button {
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.filters {
+  display: flex;
+  gap: 6px;
+  margin: 10px 0;
+}
+
+.filter {
+  flex: 1;
+  background: #334155;
+  color: var(--muted);
+  border: none;
+  padding: 6px 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.filter.active {
+  background: var(--accent);
+  color: white;
+}
+
+.progress-bar {
+  background: #334155;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 12px;
+  margin: 10px 0;
+}
+
+#progress {
+  background: linear-gradient(90deg, var(--accent), var(--success));
+  height: 100%;
+  width: 0%;
+  transition: width 0.3s;
+}
+
+#stats {
+  color: var(--muted);
+  font-size: 13px;
+  text-align: right;
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.task {
+  background: #27364a;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task.completed .title {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+.title {
+  font-weight: bold;
+}
+
+.meta {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.actions button {
+  flex: 1;
+  margin: 3px;
+  background: #334155;
+}
+
+.actions button:hover {
+  background: var(--accent);
+  color: white;
+}
+
+#search {
+  width: 100%;
+  margin-top: 10px;
+  background: #334155;
+  color: white;
+}

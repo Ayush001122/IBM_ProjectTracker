@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager with Progress Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div>
+        <h1>Task Manager — Progress Tracker</h1>
+        <div class="subtitle">Manage your daily tasks & track your progress</div>
+      </div>
+      <div id="clock">--:--</div>
+    </header>
+
+    <div class="card">
+      <form id="taskForm" class="row">
+        <input id="title" type="text" placeholder="Enter task..." required>
+        <select id="category">
+          <option value="General">General</option>
+          <option value="Work">Work</option>
+          <option value="Personal">Personal</option>
+          <option value="Study">Study</option>
+        </select>
+        <input id="due" type="date">
+        <button type="submit">Add</button>
+      </form>
+
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="active">Active</button>
+        <button class="filter" data-filter="completed">Completed</button>
+        <button class="filter" data-filter="today">Due Today</button>
+      </div>
+
+      <div class="progress-bar">
+        <div id="progress"></div>
+      </div>
+      <p id="stats">0 / 0 tasks completed</p>
+
+      <input type="text" id="search" placeholder="Search tasks..." />
+
+      <ul id="taskList"></ul>
+
+      <div class="actions">
+        <button id="clearCompleted">Clear Completed</button>
+        <button id="clearAll">Clear All</button>
+        <button id="exportBtn">Export JSON</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
